@@ -26,7 +26,7 @@ $ cat /etc/physician.conf
 <table>
   <tr>
     <td width="25%">🎓 <b>Degree</b></td>
-    <td>BS Computer Engineering @ <b>De La Salle University</b> (ongoing)</td>
+    <td>BS Computer Engineering @ <b>De La Salle University</b></td>
   </tr>
   <tr>
     <td>💼 <b>Role</b></td>
